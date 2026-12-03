@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A7 Bible Verse Cards — Studio & PDF Export</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <!-- Single shared botanical sprig vector definition (referenced via <use href="#sprig" />) -->
+  <svg class="svg-defs" aria-hidden="true" focusable="false">
+    <symbol id="sprig" viewBox="0 0 110 150">
+      <path d="M 4 150 C 12 124, 24 94, 42 54" fill="none" stroke="#8E9B90" stroke-width="1.2" stroke-linecap="round" />
+      <path d="M 7 150 C 18 128, 34 104, 58 72" fill="none" stroke="#99A69B" stroke-width="1.05" stroke-linecap="round" />
+      <path d="M 2 150 C 8 120, 14 90, 21 56" fill="none" stroke="#839185" stroke-width="1.1" stroke-linecap="round" />
+      <path d="M 10 150 C 24 134, 42 116, 66 94" fill="none" stroke="#9FA99E" stroke-width="0.95" stroke-linecap="round" />
+      <ellipse cx="14" cy="112" rx="6.5" ry="4.5" transform="rotate(-38 14 112)" fill="#96A498" fill-opacity="0.82" />
+      <ellipse cx="24" cy="106" rx="6.2" ry="4.4" transform="rotate(18 24 106)" fill="#A7B4A8" fill-opacity="0.78" />
+      <ellipse cx="13" cy="94" rx="6.8" ry="4.8" transform="rotate(-48 13 94)" fill="#89988B" fill-opacity="0.85" />
+      <ellipse cx="25" cy="89" rx="6.2" ry="4.5" transform="rotate(12 25 89)" fill="#9BA89D" fill-opacity="0.8" />
+      <ellipse cx="15" cy="76" rx="6.5" ry="4.6" transform="rotate(-45 15 76)" fill="#94A296" fill-opacity="0.85" />
+      <ellipse cx="26" cy="72" rx="5.8" ry="4.2" transform="rotate(15 26 72)" fill="#ABB7AC" fill-opacity="0.75" />
+      <ellipse cx="18" cy="60" rx="5.5" ry="4.0" transform="rotate(-32 18 60)" fill="#8C9B8E" fill-opacity="0.85" />
+      <ellipse cx="33" cy="96" rx="6.5" ry="4.5" transform="rotate(-30 33 96)" fill="#95A397" fill-opacity="0.8" />
+      <ellipse cx="43" cy="92" rx="6.2" ry="4.3" transform="rotate(24 43 92)" fill="#A8B5A9" fill-opacity="0.76" />
+      <ellipse cx="38" cy="78" rx="6.5" ry="4.6" transform="rotate(-34 38 78)" fill="#8B9A8D" fill-opacity="0.85" />
+      <ellipse cx="49" cy="76" rx="6.0" ry="4.2" transform="rotate(20 49 76)" fill="#9EABA0" fill-opacity="0.8" />
+      <ellipse cx="42" cy="61" rx="5.6" ry="4.0" transform="rotate(-28 42 61)" fill="#95A397" fill-opacity="0.82" />
+      <ellipse cx="52" cy="108" rx="6.2" ry="4.2" transform="rotate(-20 52 108)" fill="#9FA99E" fill-opacity="0.78" />
+      <ellipse cx="61" cy="104" rx="5.8" ry="4.0" transform="rotate(28 61 104)" fill="#B1BCB2" fill-opacity="0.72" />
+      <ellipse cx="63" cy="93" rx="5.4" ry="3.8" transform="rotate(-12 63 93)" fill="#95A397" fill-opacity="0.8" />
+      <g transform="translate(22, 43)">
+        <circle cx="-3.5" cy="1" r="3.6" fill="#F4C7BC" fill-opacity="0.85" />
+        <circle cx="3.5" cy="1" r="3.6" fill="#F6D1C7" fill-opacity="0.85" />
+        <circle cx="0" cy="-2.8" r="3.8" fill="#F1B9AC" fill-opacity="0.85" />
+        <circle cx="0" cy="2.5" r="3.2" fill="#F8DDD5" fill-opacity="0.9" />
+        <path d="M -1.5 0 Q 0 -2 1.5 0" fill="none" stroke="#D99B8C" stroke-width="0.65" stroke-linecap="round" />
+      </g>
+      <g transform="translate(36, 36)">
+        <circle cx="-3.8" cy="1.2" r="3.8" fill="#F5CBC0" fill-opacity="0.85" />
+        <circle cx="3.8" cy="1.2" r="3.8" fill="#F2BEB1" fill-opacity="0.85" />
+        <circle cx="0" cy="-3" r="4.0" fill="#F7D6CD" fill-opacity="0.88" />
+        <circle cx="0" cy="2.6" r="3.4" fill="#F4C5B9" fill-opacity="0.9" />
+        <path d="M -1.5 0.5 Q 0 -1.8 1.5 0.5" fill="none" stroke="#D99B8C" stroke-width="0.65" stroke-linecap="round" />
+      </g>
+      <g transform="translate(49, 48)">
+        <circle cx="-3.5" cy="1" r="3.5" fill="#F2BEB1" fill-opacity="0.85" />
+        <circle cx="3.5" cy="1" r="3.5" fill="#F6D2C9" fill-opacity="0.85" />
+        <circle cx="0" cy="-2.5" r="3.6" fill="#F4C7BC" fill-opacity="0.85" />
+        <circle cx="0" cy="2.2" r="3.0" fill="#F9E0D9" fill-opacity="0.9" />
+        <path d="M -1.2 0 Q 0 -1.5 1.2 0" fill="none" stroke="#D99B8C" stroke-width="0.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(61, 61)">
+        <circle cx="-3.2" cy="1" r="3.2" fill="#F5CBC0" fill-opacity="0.85" />
+        <circle cx="3.2" cy="1" r="3.2" fill="#F2BEB1" fill-opacity="0.85" />
+        <circle cx="0" cy="-2.4" r="3.4" fill="#F7D6CD" fill-opacity="0.88" />
+        <circle cx="0" cy="2.0" r="2.8" fill="#F4C5B9" fill-opacity="0.9" />
+      </g>
+      <circle cx="29" cy="53" r="2.4" fill="#F4C7BC" fill-opacity="0.75" />
+      <circle cx="45" cy="39" r="2.2" fill="#F2BEB1" fill-opacity="0.75" />
+      <circle cx="56" cy="53" r="2.0" fill="#F6D1C7" fill-opacity="0.75" />
+      <circle cx="69" cy="73" r="2.3" fill="#F4C7BC" fill-opacity="0.72" />
+    </symbol>
+  </svg>
+
+  <div class="app-shell">
+    <!-- Sidebar Editor (hidden automatically when printing / exporting PDF) -->
+    <aside class="sidebar no-print" aria-label="Verse card editor">
+      <header class="sidebar-header">
+        <div>
+          <h1>A7 Verse Cards</h1>
+          <p class="stats" id="deck-stats">0 cards · 0 A4 sheets</p>
+        </div>
+        <button type="button" id="export-pdf-btn" class="btn btn-primary">
+          Export PDF
+        </button>
+      </header>
+
+      <div class="print-hint" id="print-hint" role="note">
+        <strong>PDF Tip:</strong> Choose <em>Save as PDF</em>, Paper <em>A4</em>, Layout <em>Landscape</em>, Margins <em>None</em>.
+      </div>
+
+      <form id="verse-form" class="card-form">
+        <div class="form-header">
+          <h2 id="form-title">Add New Verse</h2>
+          <span class="size-badge" id="auto-size-badge">Auto: Short</span>
+        </div>
+
+        <label class="field">
+          <span>Verse Text</span>
+          <textarea id="verse-text" rows="4" required placeholder="Enter the scripture verse..."></textarea>
+          <small class="field-meta"><span id="char-count">0</span> characters</small>
+        </label>
+
+        <div class="field-row">
+          <label class="field">
+            <span>Reference</span>
+            <input type="text" id="verse-ref" required placeholder="e.g. Psalm 23:1">
+          </label>
+          <label class="field field-sm">
+            <span>Translation</span>
+            <input type="text" id="verse-trans" list="translation-options" placeholder="NKJV">
+            <datalist id="translation-options">
+              <option value="NKJV"></option>
+              <option value="KJV"></option>
+              <option value="AMP"></option>
+              <option value="TPT"></option>
+              <option value="ESV"></option>
+              <option value="NIV"></option>
+              <option value="NLT"></option>
+              <option value="CSB"></option>
+            </datalist>
+          </label>
+        </div>
+
+        <div class="field-row">
+          <label class="field">
+            <span>Text Size</span>
+            <select id="verse-size">
+              <option value="auto">Auto (by length)</option>
+              <option value="short">Short (11.7pt)</option>
+              <option value="med">Medium (11.2pt)</option>
+              <option value="long">Long (11pt)</option>
+              <option value="xlarge">X-Large (10.8pt)</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" id="save-btn" class="btn btn-accent">Add Card</button>
+          <button type="button" id="cancel-edit-btn" class="btn btn-ghost" hidden>Cancel</button>
+        </div>
+      </form>
+
+      <section class="deck-section">
+        <div class="deck-toolbar">
+          <input type="search" id="search-input" placeholder="Filter verses or references..." aria-label="Filter verses">
+          <div class="toolbar-buttons">
+            <button type="button" id="export-json-btn" class="btn btn-sm" title="Download backup JSON">Export JSON</button>
+            <label class="btn btn-sm file-btn" title="Import verses from JSON">
+              Import
+              <input type="file" id="import-json-input" accept="application/json,.json" hidden>
+            </label>
+            <button type="button" id="reset-btn" class="btn btn-sm btn-danger-ghost" title="Restore original 23 verses">Reset</button>
+          </div>
+        </div>
+
+        <ul id="verse-list" class="verse-list"></ul>
+      </section>
+
+      <details class="options-panel">
+        <summary>Sheet &amp; Print Options</summary>
+        <div class="options-body">
+          <label class="toggle-row">
+            <input type="checkbox" id="toggle-cut-lines" checked>
+            <span>Show dashed cut lines</span>
+          </label>
+          <label class="toggle-row">
+            <input type="checkbox" id="toggle-sprig" checked>
+            <span>Show botanical sprig</span>
+          </label>
+          <label class="field">
+            <span>Preview Zoom</span>
+            <select id="zoom-select">
+              <option value="fit" selected>Fit to screen</option>
+              <option value="0.6">60%</option>
+              <option value="0.8">80%</option>
+              <option value="1">100% (Actual A4)</option>
+            </select>
+          </label>
+        </div>
+      </details>
+    </aside>
+
+    <!-- Print / Preview Area -->
+    <main class="preview-pane" id="preview-pane">
+      <div class="sheets-scale-wrap" id="sheets-scale-wrap">
+        <div id="sheets-container" class="sheets-container"></div>
+      </div>
+    </main>
+  </div>
+
+  <script src="verses-data.js"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>
+
