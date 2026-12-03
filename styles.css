@@ -8,7 +8,7 @@
   --trans-font: "Lato", "Google Sans", Arial, sans-serif;
 
   /* Font sizes by verse length */
-  --size-short: 11.7pt;
+  --size-short: 12pt;
   --size-med: 11.2pt;
   --size-long: 11pt;
   --size-xlarge: 10pt;
@@ -48,6 +48,7 @@
 
 html,
 body {
+  line-height: 1.2;
   margin: 0;
   padding: 0;
   background-color: var(--ui-bg);
@@ -488,10 +489,9 @@ body {
 .card-frame {
   width: 100%;
   height: 100%;
-  border: 0.65pt solid var(--border-color);
   position: relative;
   overflow: hidden;
-  padding: 5.5mm 6mm;
+  padding: 5.5mm;
   background-color: var(--card-bg);
   font-family: var(--verse-font);
   color: var(--text-color);
@@ -526,10 +526,12 @@ body {
   position: relative;
   z-index: 2;
   text-align: left;
+  
+  justify-content: center;
 }
 
 .content-box.size-short {
-  padding-top: 20mm;
+  padding-top: 15mm;
 }
 
 .content-box.size-short .verse-text {
@@ -556,7 +558,7 @@ body {
 }
 
 .content-box.size-xlarge {
-  padding-top: 3mm;
+  padding-top: 0;
 }
 
 .content-box.size-xlarge .verse-text {

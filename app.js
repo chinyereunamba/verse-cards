@@ -71,9 +71,9 @@
 
   function inferSize(text) {
     const len = text.trim().length;
-    if (len <= 115) return "short";
-    if (len <= 165) return "med";
-    if (len <= 230) return "long";
+    if (len <= 200) return "short";
+    // if (len <= ) return "med";
+    if (len <= 260) return "long";
     return "xlarge";
   }
 
